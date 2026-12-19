@@ -1,0 +1,29 @@
+replicaCount: 2
+
+image:
+  repository: enterprise-bot-part1
+  tag: dev
+  pullPolicy: IfNotPresent
+
+config:
+  appName: enterprise-bot
+  version: 1.0.0
+
+service:
+  type: ClusterIP
+  port: 8080
+
+ingress:
+  enabled: true
+  className: ""
+  annotations: {}
+  host: demo.local
+  tls: []
+
+resources:
+  requests:
+    cpu: 100m
+    memory: 128Mi
+  limits:
+    cpu: 500m
+    memory: 256Mi

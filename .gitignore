@@ -1,0 +1,37 @@
+# Private debugging transcript
+lab/part4-session.log
+
+# Secrets and environment files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+kubeconfig
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.bak
+*.orig
+*~
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editor and OS artifacts
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build and generated artifacts
+build/
+dist/
+*.egg-info/
+*.tar
+*.gz
